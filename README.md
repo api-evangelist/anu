@@ -84,6 +84,12 @@ Everything profiled for Australian National University is published on APIs.io r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Australian National University Agentic Access](https://apis.io/agentic-access/anu/anu-agentic-access/)
+
 #### JSON Schema (2)
 
 The data models the API reads and writes.
@@ -101,9 +107,9 @@ Linked-data contexts for the provider's vocabulary.
 
 Example requests and responses.
 
-- [Anu Qrng Legacy Uint8 Example](https://apis.io/examples/anu/anu-qrng-legacy-uint8-example/)
-- [Anu Quantum Numbers Forbidden Example](https://apis.io/examples/anu/anu-quantum-numbers-forbidden-example/)
-- [Anu Quantum Numbers Hex16 Example](https://apis.io/examples/anu/anu-quantum-numbers-hex16-example/)
+- [Australian National University Qrng Legacy Uint8 Example](https://apis.io/examples/anu/anu-qrng-legacy-uint8-example/)
+- [Australian National University Quantum Numbers Forbidden Example](https://apis.io/examples/anu/anu-quantum-numbers-forbidden-example/)
+- [Australian National University Quantum Numbers Hex16 Example](https://apis.io/examples/anu/anu-quantum-numbers-hex16-example/)
 
 #### Governance rules (1)
 
@@ -115,32 +121,32 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Anu Authentication](https://apis.io/security/anu/anu-authentication/)
-- [Anu Domain Security](https://apis.io/security/anu/anu-domain-security/)
+- [Australian National University Authentication](https://apis.io/security/anu/anu-authentication/)
+- [Australian National University Domain Security](https://apis.io/security/anu/anu-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Anu Scopes](https://apis.io/scopes/anu/anu-scopes/)
+- [Australian National University Scopes](https://apis.io/scopes/anu/anu-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Anu Plans Pricing](https://apis.io/plans/anu/anu-plans-pricing/)
+- [Australian National University Plans Pricing](https://apis.io/plans/anu/anu-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Anu Rate Limits](https://apis.io/rate-limits/anu/anu-rate-limits/)
+- [Australian National University Rate Limits](https://apis.io/rate-limits/anu/anu-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Anu Finops](https://apis.io/finops/anu/anu-finops/)
+- [Australian National University Finops](https://apis.io/finops/anu/anu-finops/)
 
 ## Where to find this API
 
@@ -157,7 +163,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.0** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -168,7 +174,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 28.6 |
 | Access clarity | 42.1 |
 
-**Agent readiness 24.5** — agent-aware
+**Agent readiness 25.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -191,6 +197,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 42.2** — Education & Research
 
