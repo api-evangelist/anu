@@ -90,10 +90,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Australian National University Agentic Access](https://apis.io/agentic-access/anu/anu-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
+- [LegacyQrngResponse](https://apis.io/schemas/anu/anu-legacy-qrng-response/)
 - [ANU Quantum Numbers request parameters](https://apis.io/schemas/anu/anu-quantum-numbers-request/)
 - [ANU Quantum Numbers response](https://apis.io/schemas/anu/anu-quantum-numbers-response/)
 
